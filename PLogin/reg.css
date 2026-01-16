@@ -1,0 +1,35 @@
+
+h1{
+    color: aliceblue;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    margin-bottom: 10px;
+    text-shadow: 1px 1px 3px black;
+}
+h2{
+
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    text-shadow: 100px, 100px, 100px;
+    color: beige;
+    margin: 10px;
+    text-shadow: 1px 1px 3px black;
+}
+body {
+display: flex;    
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;    
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    background: linear-gradient( 10deg, rgb(0, 47, 255),rgb(8, 185, 255));
+    height: 100vh;
+    color: aliceblue;
+
+}
+form{
+    color: aliceblue;
+    border-radius: 10px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-size: large
+}
+button{
+    
+}
